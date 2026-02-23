@@ -184,7 +184,7 @@ export default function Auth() {
           )}
 
           <form onSubmit={handleSubmit} className="space-y-4">
-            {isRegister && selectedRole !== 'admin' && (
+            {isRegister && (
               <div>
                 <label className="block text-sm font-medium text-gray-700 mb-1">Name</label>
                 <input
